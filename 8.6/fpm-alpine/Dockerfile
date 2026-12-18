@@ -33,11 +33,11 @@ RUN --mount=type=bind,from=ghcr.io/php/pie:bin,source=/pie,target=/usr/local/bin
     pie install --no-cache microsoft/sqlsrv; \
     pie install --no-cache microsoft/pdo_sqlsrv; \
     # iamgick is not compatible with PHP 8.6 yet
-    # pie install --no-cache imagick/imagick; \
+    pie install --no-cache imagick/imagick; \
     # ds is not compatible with PHP 8.6 yet
-    # pie install --no-cache php-ds/ext-ds; \
+    pie install --no-cache php-ds/ext-ds; \
     # redis is not compatible with PHP 8.6 yet
-    # pie install --no-cache phpredis/phpredis; \
+    pie install --no-cache phpredis/phpredis; \
     apk del .build-deps; \
     rm -rf /tmp/* /var/cache/apk/* /var/tmp/*
 
